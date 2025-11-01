@@ -5,10 +5,11 @@
         <section class="pt-20 md:pt-40">
             <div class="container mx-auto px-8 lg:flex">
                 <div class="text-center lg:text-left lg:w-1/2">
-                    <h1 class="text-4xl lg:text-5xl xl:text-6xl font-bold leading-none">Main title of your
-                        landing page</h1>
-                    <p class="text-xl lg:text-2xl mt-6 font-light">Free landing page template to promote your
-                        business startup and generate leads for the offered services
+                    <h1 class="text-4xl lg:text-5xl xl:text-6xl font-bold leading-none">Lightning-Fast Hosting for Your
+                        Next Big Project.</h1>
+                    <p class="text-xl lg:text-2xl mt-6 font-light">Whether you’re building your first website or
+                        managing multiple domains, ACME Corp gives you the tools, speed, and support you need to stay
+                        online and ahead of the competition.
                     </p>
                     <p class="mt-8 md:mt-12">
                         <button type="button" class=" py-4 px-12 bg-teal-500 hover:bg-teal-600 rounded text-white">Get
@@ -355,32 +356,31 @@
                     <div class="flex-1 px-3">
                         <div class="p-12 rounded-lg border border-solid border-gray-200 mb-8"
                             style="box-shadow:0 10px 28px rgba(0,0,0,.08)">
-                            <p class="font-semibold text-xl">Service One
-
+                            <p class="font-semibold text-xl">⚡ Blazing-Fast Performance
                             </p>
-                            <p class="mt-4">An enim nullam tempor gravida donec enim ipsum blandit porta justo
-                                integer odio velna vitae auctor integer.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="flex-1 px-3">
-                        <div class="p-12 rounded-lg border border-solid border-gray-200 mb-8"
-                            style="box-shadow:0 10px 28px rgba(0,0,0,.08)">
-                            <p class="font-semibold text-xl">Service Two
-                            </p>
-                            <p class="mt-4">An enim nullam tempor gravida donec enim ipsum blandit porta justo
-                                integer odio velna vitae auctor integer.
+                            <p class="mt-4">Experience lightning-speed websites powered by advanced SSD servers and
+                                global CDN support. Your visitors get instant load times — anywhere, anytime.
                             </p>
                         </div>
                     </div>
                     <div class="flex-1 px-3">
                         <div class="p-12 rounded-lg border border-solid border-gray-200 mb-8"
                             style="box-shadow:0 10px 28px rgba(0,0,0,.08)">
-                            <p class="font-semibold text-xl">Service Three
+                            <p class="font-semibold text-xl">🛡️ Rock-Solid Security
+                            </p>
+                            <p class="mt-4">Stay protected with automatic malware scans, free SSL certificates, and
+                                advanced firewalls that keep your website safe around the clock.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex-1 px-3">
+                        <div class="p-12 rounded-lg border border-solid border-gray-200 mb-8"
+                            style="box-shadow:0 10px 28px rgba(0,0,0,.08)">
+                            <p class="font-semibold text-xl">🤝 24/7 Expert Support
 
                             </p>
-                            <p class="mt-4">An enim nullam tempor gravida donec enim ipsum blandit porta justo
-                                integer odio velna vitae auctor integer.
+                            <p class="mt-4">Our friendly hosting experts are available day and night to help you with
+                                setup, migration, or any technical issue — because your website deserves nonstop care.
                             </p>
                         </div>
                     </div>
@@ -394,9 +394,10 @@
             <div class="container mx-auto px-16 items-center flex flex-col lg:flex-row">
                 <div class="lg:w-1/2">
                     <div class="lg:pr-32 xl:pr-48">
-                        <h3 class="text-3xl font-semibold leading-tight">Market Analysis</h3>
-                        <p class="mt-8 text-xl font-light leading-relaxed">Our team of enthusiastic marketers
-                            will analyse and evaluate how your company stacks against the closest competitors
+                        <h3 class="text-3xl font-semibold leading-tight">⚡ Speed That Sells</h3>
+                        <p class="mt-8 text-xl font-light leading-relaxed">Don’t lose visitors to slow load times. With
+                            ACME Corp’s ultra-fast SSD servers and global CDN, your website loads in a blink — keeping
+                            customers engaged and sales flowing.
                         </p>
                     </div>
                 </div>
@@ -558,10 +559,10 @@
             <div class="container mx-auto px-16 items-center flex flex-col lg:flex-row">
                 <div class="lg:w-1/2">
                     <div class="lg:pl-32 xl:pl-48">
-                        <h3 class="text-3xl font-semibold leading-tight">Design And Plan Your Business Growth
-                            Steps</h3>
-                        <p class="mt-8 text-xl font-light leading-relaxed">Once the market analysis process is
-                            completed our staff will search for opportunities that are in reach
+                        <h3 class="text-3xl font-semibold leading-tight">🛡️ Security You Can Trust</h3>
+                        <p class="mt-8 text-xl font-light leading-relaxed">Give your visitors peace of mind. Our
+                            enterprise-grade protection includes free SSL, 24/7 monitoring, and malware defense — so
+                            your business stays safe and credible.
                         </p>
                     </div>
                 </div>
@@ -722,10 +723,11 @@
             <div class="container mx-auto px-16 items-center flex flex-col lg:flex-row">
                 <div class="lg:w-1/2">
                     <div class="lg:pr-32 xl:pr-48">
-                        <h3 class="text-3xl font-semibold leading-tight">Search For Performance Optimization
+                        <h3 class="text-3xl font-semibold leading-tight">🤝 Support That Never Sleeps
                         </h3>
-                        <p class="mt-8 text-xl font-light leading-relaxed">With all the information in place you
-                            will be presented with an action plan that your company needs to follow
+                        <p class="mt-8 text-xl font-light leading-relaxed">Whether it’s day or night, our expert team is
+                            always here to help you. From setup to scaling, we ensure your website runs smoothly — so
+                            you can focus on growing your business.
                         </p>
                     </div>
                 </div>
@@ -889,21 +891,21 @@
                 </p>
                 <div class="flex flex-col sm:flex-row mt-8 lg:px-24">
                     <div class="w-full sm:w-1/3">
-                        <p class="text-4xl lg:text-6xl font-semibold text-teal-500">+100%
+                        <p class="text-4xl lg:text-6xl font-semibold text-teal-500">+99.9%
                         </p>
-                        <p class="font-semibold mb-6">Stats Information
-                        </p>
-                    </div>
-                    <div class="w-full sm:w-1/3">
-                        <p class="text-4xl lg:text-6xl font-semibold text-teal-500">+100%
-                        </p>
-                        <p class="font-semibold mb-6">Stats Information
+                        <p class="font-semibold mb-6">Uptime Guarantee
                         </p>
                     </div>
                     <div class="w-full sm:w-1/3">
-                        <p class="text-4xl lg:text-6xl font-semibold text-teal-500">+100%
+                        <p class="text-4xl lg:text-6xl font-semibold text-teal-500">+85%
                         </p>
-                        <p class="font-semibold mb-6">Stats Information
+                        <p class="font-semibold mb-6">Faster Load Speeds
+                        </p>
+                    </div>
+                    <div class="w-full sm:w-1/3">
+                        <p class="text-4xl lg:text-6xl font-semibold text-teal-500">+98%
+                        </p>
+                        <p class="font-semibold mb-6">Customer Satisfaction
                         </p>
                     </div>
                 </div>
@@ -920,18 +922,17 @@
                     <div class="flex-1 px-3">
                         <div class="p-12 rounded-lg border border-solid border-gray-200 mb-8"
                             style="box-shadow:0 10px 28px rgba(0,0,0,.08)">
-                            <p class="text-xl font-semibold">Lorem ipsum dolor sit amet, consectetur adipiscing
-
+                            <p class="text-xl font-semibold">ACME Corp made launching my portfolio site effortless
                             </p>
-                            <p class="mt-6">Eu lobortis elementum nibh tellus molestie nunc non blandit massa.
-                                Sit amet consectetur adipiscing elit duis.
+                            <p class="mt-6">The speed and support are unmatched. My website loads instantly, and
+                                whenever I needed help, their support team responded within minutes.
                             </p>
                             <div class="flex items-center mt-8"><img class="w-12 h-12 mr-4 rounded-full"
-                                    src="https://placeimg.com/150/150/people" alt="Jane Doe">
+                                    src="https://placeimg.com/150/150/people" alt="Emily Carter">
                                 <div>
-                                    <p>Jane Doe
+                                    <p>Emily Carter
                                     </p>
-                                    <p class="text-sm text-gray-600">Director of Research and Data
+                                    <p class="text-sm text-gray-600">Founder, BrightPath Designs
                                     </p>
                                 </div>
                             </div>
@@ -940,18 +941,17 @@
                     <div class="flex-1 px-3">
                         <div class="p-12 rounded-lg border border-solid border-gray-200 mb-8"
                             style="box-shadow:0 10px 28px rgba(0,0,0,.08)">
-                            <p class="text-xl font-semibold">Lorem ipsum dolor sit amet, consectetur adipiscing
-
+                            <p class="text-xl font-semibold">Reliable hosting that scales with our business.
                             </p>
-                            <p class="mt-6">Eu lobortis elementum nibh tellus molestie nunc non blandit massa.
-                                Sit amet consectetur adipiscing elit duis.
+                            <p class="mt-6">We’ve been with ACME Corp for over two years, and their uptime and
+                                performance have been flawless. The migration support alone saved us days of effort.
                             </p>
                             <div class="flex items-center mt-8"><img class="w-12 h-12 mr-4 rounded-full"
-                                    src="https://placeimg.com/150/150/people" alt="John Doe">
+                                    src="https://placeimg.com/150/150/people" alt="Rajesh Verma">
                                 <div>
-                                    <p>John Doe
+                                    <p>Rajesh Verma
                                     </p>
-                                    <p class="text-sm text-gray-600">Director of Research and Data
+                                    <p class="text-sm text-gray-600">CEO, TechNova Solutions
                                     </p>
                                 </div>
                             </div>
@@ -960,18 +960,17 @@
                     <div class="flex-1 px-3">
                         <div class="p-12 rounded-lg border border-solid border-gray-200 mb-8"
                             style="box-shadow:0 10px 28px rgba(0,0,0,.08)">
-                            <p class="text-xl font-semibold">Lorem ipsum dolor sit amet, consectetur adipiscing
-
+                            <p class="text-xl font-semibold">ACME Corp helped boost our online store’s sales.
                             </p>
-                            <p class="mt-6">Eu lobortis elementum nibh tellus molestie nunc non blandit massa.
-                                Sit amet consectetur adipiscing elit duis.
+                            <p class="mt-6">After switching to ACME, our site became noticeably faster, which improved
+                                our SEO and conversions. It’s the perfect hosting partner for any e-commerce business.
                             </p>
                             <div class="flex items-center mt-8"><img class="w-12 h-12 mr-4 rounded-full"
-                                    src="https://placeimg.com/150/150/people" alt="Jane Smith">
+                                    src="https://placeimg.com/150/150/people" alt="Sarah Johnson">
                                 <div>
-                                    <p>Jane Smith
+                                    <p>Sarah Johnson
                                     </p>
-                                    <p class="text-sm text-gray-600">Director of Research and Data
+                                    <p class="text-sm text-gray-600">Marketing Manager, GreenMart Online
                                     </p>
                                 </div>
                             </div>
@@ -984,8 +983,8 @@
 
         <section class="container mx-auto my-20 py-24 bg-gray-200 rounded-lg text-center">
             <h3 class="text-5xl font-semibold">Ready to grow your business?</h3>
-            <p class="mt-8 text-xl font-light">Quis lectus nulla at volutpat diam ut. Enim lobortis scelerisque
-                fermentum dui faucibus in.
+            <p class="mt-8 text-xl font-light">Your business deserves better hosting — start growing with ACME Corp
+                today.
             </p>
             <p class="mt-8">
                 <button type="button" class=" py-5 px-16 text-lg bg-teal-500 hover:bg-teal-600 rounded text-white ">Get
