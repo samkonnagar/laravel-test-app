@@ -928,7 +928,7 @@
                                 whenever I needed help, their support team responded within minutes.
                             </p>
                             <div class="flex items-center mt-8"><img class="w-12 h-12 mr-4 rounded-full"
-                                    src="https://placeimg.com/150/150/people" alt="Emily Carter">
+                                    src="/users/user-1.jpg" alt="Emily Carter">
                                 <div>
                                     <p>Emily Carter
                                     </p>
@@ -947,7 +947,7 @@
                                 performance have been flawless. The migration support alone saved us days of effort.
                             </p>
                             <div class="flex items-center mt-8"><img class="w-12 h-12 mr-4 rounded-full"
-                                    src="https://placeimg.com/150/150/people" alt="Rajesh Verma">
+                                    src="/users/user-2.jpg" alt="Rajesh Verma">
                                 <div>
                                     <p>Rajesh Verma
                                     </p>
@@ -966,9 +966,9 @@
                                 our SEO and conversions. It’s the perfect hosting partner for any e-commerce business.
                             </p>
                             <div class="flex items-center mt-8"><img class="w-12 h-12 mr-4 rounded-full"
-                                    src="https://placeimg.com/150/150/people" alt="Sarah Johnson">
+                                    src="/users/user-3.jpg" alt="Sara Johnson">
                                 <div>
-                                    <p>Sarah Johnson
+                                    <p>Sara Johnson
                                     </p>
                                     <p class="text-sm text-gray-600">Marketing Manager, GreenMart Online
                                     </p>
