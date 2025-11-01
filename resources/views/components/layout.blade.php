@@ -27,9 +27,9 @@
                 </a>
                 <div class="flex mt-4 sm:mt-0">
                     <a class="px-4" href="/pricing">Pricing</a>
-                    <a class="px-4" href="#services">Services</a>
-                    <a class="px-4" href="#stats">Stats</a>
-                    <a class="px-4" href="#testimonials">Testimonials</a>
+                    <a class="px-4" href="/#services">Services</a>
+                    <a class="px-4" href="/#stats">Stats</a>
+                    <a class="px-4" href="/#testimonials">Testimonials</a>
                 </div>
                 <div class="hidden md:block">
                     <a href="/about" class=" py-3 px-8 text-sm bg-teal-500 hover:bg-teal-600 rounded text-white ">About
